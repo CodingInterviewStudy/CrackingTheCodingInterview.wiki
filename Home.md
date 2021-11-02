@@ -5,8 +5,8 @@
 
 ## 1주차
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-1)
-    - 연결리스트 (139쪽)
-    - 비트 조작 (166쪽)
+    - 연결리스트 (139쪽;5장)
+    - 비트 조작 (166쪽;8장)
 - [이름](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-2)
 - [이름](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-3)
 
