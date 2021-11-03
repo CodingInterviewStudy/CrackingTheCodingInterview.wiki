@@ -8,6 +8,8 @@
     - 비트 조작 (166쪽;8장)
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-2)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-3)
+    - 스택과큐 (144쪽;4장)
+    - 자바 (234쪽;5장)
 
 ## 2주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-1)
