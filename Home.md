@@ -7,6 +7,8 @@
     - 연결리스트 (139쪽;5장)
     - 비트 조작 (166쪽;8장)
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-2)
+    - 데이터베이스 (248쪽;5장)
+    - 스레드와 락 (255쪽;5장)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/1주차-3)
     - 스택과큐 (144쪽;4장)
     - 자바 (234쪽;5장)
