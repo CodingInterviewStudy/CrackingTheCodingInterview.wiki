@@ -12,8 +12,6 @@
 
 ## 2주차
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-1)
-    - 연결리스트 (139쪽;5장)
-    - 비트 조작 (166쪽;8장)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-2)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-3)
 
