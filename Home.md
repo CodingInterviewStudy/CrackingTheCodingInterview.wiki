@@ -15,6 +15,7 @@
 
 ## 2주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-1)
+  - 재귀와 동적 프로그래밍(192쪽;8장)  
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-2)
   - 트리와 그래프(149쪽;13장)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-3)
