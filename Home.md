@@ -19,5 +19,5 @@
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-2)
   - 트리와 그래프(149쪽;13장)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-3)
-
+  - 정렬과 탐색(216쪽;10장)
 
