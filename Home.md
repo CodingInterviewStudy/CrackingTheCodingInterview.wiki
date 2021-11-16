@@ -21,10 +21,7 @@
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-3)
   - 정렬과 탐색(216쪽;10장)
 
-## 1주차
+## 3주차
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-1)
-    -
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-2)
-    -
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-3)
-    - 
