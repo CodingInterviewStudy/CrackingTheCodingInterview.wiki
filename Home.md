@@ -25,4 +25,5 @@
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-1)
     - 네트워킹 (79쪽, [4판 책링크](https://iscareers.byu.edu/documents/Resources/Cracking%20the%20Coding%20Interview,%204%20Edition%20-%20150%20Programming%20Interview%20Questions%20and%20Solutions.pdf))
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-2)
+    - 객체지향설계 (185쪽)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-3)
