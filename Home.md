@@ -23,6 +23,6 @@
 
 ## 3주차
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-1)
-    - 객체 지향 설계 (185쪽;6장)
+    - 네트워킹
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-2)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-3)
