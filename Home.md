@@ -28,3 +28,9 @@
     - 객체지향설계 (185쪽)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/3주차-3)
     - 그래프(156쪽)
+
+## 4주차
+- [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-1)
+- [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-2)
+- [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-3)
+
