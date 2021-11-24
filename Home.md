@@ -32,5 +32,6 @@
 ## 4주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-1)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-2)
+    - 배열과 문자열(133쪽)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-3)
 
