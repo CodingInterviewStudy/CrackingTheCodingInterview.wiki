@@ -141,7 +141,7 @@ for(let a of arrA){
 ### 재귀적으로 수행 시간 구하기
 
 ~~~javascript
-function f(let n){
+function f(n){
     if(n<=1){
         return 1;
     }    
@@ -159,5 +159,60 @@ function f(let n){
 - 8^n = 2^n * 2^n * 2^n 
 - 8^n 과  2^n은 2^2n만큼의 차이가 있다
 
-        
-![](https://user-images.githubusercontent.com/18549026/144162716-88717184-16f9-4898-9bd1-55ac0ffe9138.png)
+<img src="https://user-images.githubusercontent.com/18549026/144162716-88717184-16f9-4898-9bd1-55ac0ffe9138.png" width="30%"  height="30%"/>
+
+#### 실습문제
+
+##### 실습1
+```javascript
+function printPairs1(array){
+    for(let i=0;i<array.length;i++){
+        for(let j=i+1; j<array.length; j++){
+            console.log(i,j);
+        }
+    }
+}
+```
+
+
+- N * N-1 으로 보이지만 코드 자체가 무슨 의미인지 생각하면 아래와 같다
+~~~
+(0,1) (0,2) (0,3) (0,4) (0,5) (0,6)
+  　　 (1,2) (1,3) (1,4) (1,5) (1,6)
+       　　  (2,3) (2,4) (2,5) (2,6)　　　　　　　　
+    　  　　   　　 (3,4) (3,5) (3,6)　　　
+ 　　   　　   　　  　　  　  ...(5,6)
+~~~
+- 1~10 값의 평균은 10/2로 1,2...N의 평균은 N/2
+- N^2/2 크기의 행렬 => O(N^2)
+
+##### 실습2
+```javascript
+function printPairs2(array){
+    for(let i=0;i<arrayA.length;i++){
+        for(let j=i+1; j<arrayB.length; j++){
+            console.log(i,j); //0(1) 시간이 걸리는 작업
+        }
+    }
+}
+```
+
+##### 실습3
+```javascript
+function printPairs3(array){
+    for(let i=0;i<arrayA.length;i++){
+        for(let j=i+1; j<arrayB.length; j++){
+            for(let k=0; k<10000; k++){
+                console.log(i,j); //0(1) 시간이 걸리는 작업
+            }
+        }
+    }
+}
+```
+
+##### 실습4
+- 다음 중 O(N)과 같은 것들은 무엇인가? 왜 그렇게 생각하는가?
+  - O(N+P), P<N/2 일 때
+  - O(2N)
+  - O(N + logN)
+  - O(N+M)
