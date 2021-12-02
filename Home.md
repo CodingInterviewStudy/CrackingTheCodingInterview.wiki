@@ -40,8 +40,5 @@
 
 ## 5주차
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-1)
-    - 
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-2)
-    - 
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-3)
-    - 
