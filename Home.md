@@ -18,7 +18,7 @@
   - 재귀와 동적 프로그래밍(192쪽;8장)  
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-2)
   - 트리와 그래프(149쪽;13장)
-- [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/2주차-3)
+- [양지웅](https://receptive-tempo-0e5.notion.site/35e62730370c4ccca365862c34004a02)
   - 정렬과 탐색(216쪽;10장)
 
 ## 3주차
@@ -34,7 +34,7 @@
     - big-O(59쪽)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-2)
     - 배열과 문자열(133쪽)
-- [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/4주차-3)
+- [양지웅](https://receptive-tempo-0e5.notion.site/AVL-Red-Black-c90837d095ad4f9fbf3da379164b7234)
     - AVL 트리, 레드-블랙 트리, 맵리듀스
 
 
