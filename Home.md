@@ -43,3 +43,4 @@
     - 테스팅 (224쪽)
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-2)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-3)
+    - 시스템 설계 및 규모 확장성(202쪽)
