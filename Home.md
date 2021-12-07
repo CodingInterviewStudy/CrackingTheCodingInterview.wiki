@@ -42,6 +42,6 @@
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-1)
     - 테스팅 (224쪽)
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-2)
-    - Rabin-Karp 부분 문자열 탐색 알고리즘
+    - Rabin-Karp 부분 문자열 탐색 알고리즘 (문자열 검색 시리즈)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-3)
     - 시스템 설계 및 규모 확장성(202쪽)
