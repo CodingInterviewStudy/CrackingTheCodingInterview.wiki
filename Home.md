@@ -48,7 +48,6 @@
 
 ## 6주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-1)
-    - [57 Insert Interval](https://leetcode.com/problems/insert-interval/)
-    - [57 Insert Interval](https://leetcode.com/problems/insert-interval/)
+    - [예시 57 Insert Interval](https://leetcode.com/problems/insert-interval/), [예시 57 Insert Interval](https://leetcode.com/problems/insert-interval/)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-2)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-3)
