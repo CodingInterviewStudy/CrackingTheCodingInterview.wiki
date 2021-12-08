@@ -45,3 +45,8 @@
     - Rabin-Karp 부분 문자열 탐색 알고리즘 (문자열 검색 시리즈)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/5주차-3)
     - 시스템 설계 및 규모 확장성(202쪽)
+
+## 6주차
+- [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-1)
+- [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-2)
+- [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-3)
