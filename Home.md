@@ -48,8 +48,8 @@
 
 ## 6주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-1)
-    - [예시 57 Insert Interval](https://leetcode.com/problems/insert-interval/)
-    - [예시 57 Insert Interval](https://leetcode.com/problems/insert-interval/)
+    - [연결리스트 삭제](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
+    - [문자열 스텍 ](https://leetcode.com/problems/valid-parentheses/)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-2)
     - 다익스트라 알고리즘
     - [백준 최단경로](https://www.acmicpc.net/problem/1753)
