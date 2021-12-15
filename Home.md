@@ -56,3 +56,5 @@
     - [백준 최단경로](https://www.acmicpc.net/problem/1753)
     - [백준 숨바꼭질3](https://www.acmicpc.net/problem/13549)
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-3)
+    - [백준 타임머신](https://www.acmicpc.net/problem/11657)
+    - [좋은 객체지향](https://receptive-tempo-0e5.notion.site/4c7b14c0ecf34a16b1f7be245a0d606a)
