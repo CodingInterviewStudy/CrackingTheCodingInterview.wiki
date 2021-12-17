@@ -58,3 +58,9 @@
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/6주차-3)
     - [백준 타임머신](https://www.acmicpc.net/problem/11657)
     - [좋은 객체지향](https://receptive-tempo-0e5.notion.site/4c7b14c0ecf34a16b1f7be245a0d606a)
+
+
+## 7주차
+- [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-1)
+- [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-2)
+- [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-3)
