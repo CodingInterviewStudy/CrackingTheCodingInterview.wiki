@@ -62,5 +62,6 @@
 
 ## 7주차
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-1)
+    - SQLD
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-2)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-3)
