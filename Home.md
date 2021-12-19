@@ -65,4 +65,4 @@
     - SQLD
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-2)
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-3)
-    - 네트워크
+    - 운영체제
