@@ -67,3 +67,10 @@
     - URI, URL, URN의 차이점
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-3)
     - 운영체제
+
+
+## 8주차
+- [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-1)
+- [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-2)
+- [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-3)
+    
