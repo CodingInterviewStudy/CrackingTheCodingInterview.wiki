@@ -64,5 +64,6 @@
 - [김유철](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-1)
     - SQLD
 - [이민현](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-2)
+    - URI, URL, URN의 차이점
 - [박태영](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/7주차-3)
     - 운영체제
