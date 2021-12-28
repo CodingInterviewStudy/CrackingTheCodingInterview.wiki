@@ -72,5 +72,7 @@
 ## 8주차
 - [김용우](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-1)
 - [정현준](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-2)
+    - [백준 타임머신](https://www.acmicpc.net/problem/11657) 밸만-포드 ➜ SPFA
+    - 정렬 분할정복
 - [양지웅](https://github.com/CodingInterviewStudy/CrackingTheCodingInterview/wiki/8주차-3)
     
